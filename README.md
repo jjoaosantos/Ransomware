@@ -8,13 +8,11 @@ Foi utilizado como base para o projeto as aulas e atividades propostas pela DIO.
 
 - **Criação do script de criptografia**: Foi utilizado a biblioteca do Fernat e Cryptography para criptografar os dados.
 - **Simular um ataque para exigir o resgate dos dados**: Após os dados terem sido criptografados, é gerado um arquivo com as instruções para o resgate dos dados.
-- **Geração de uma chave de descriptografia**: criação de um script de descriptografia, utilizado a biblioteca do Fernat e Cryptography para recuperar os dados.
+- **Geração de uma chave de descriptografia**: criação de um script de descriptografia, utilizando a biblioteca do Fernat e Cryptography para recuperar os dados.
 
 ## Medidas de Segurança
 
-Todos os experimentos serão executados em um diretório isolado, utilizando exclusivamente arquivos fictícios. A chave de recuperação será armazenada de forma segura e independente dos arquivos de teste. 
-
-A mensagem de resgate terá caráter demonstrativo, sem solicitação de pagamento ou qualquer interação financeira.
+Todos os experimentos serão executados em um diretório isolado, utilizando exclusivamente arquivos fictícios.
 
 ## Análise Prática
 
@@ -28,7 +26,7 @@ dados_confidenciais: arquivo contendo informações de identificação e dados f
 
 senhas.txt: arquivo contendo exemplos de credenciais e informações financeiras fictícias.
 
-Essa etapa representa o cenário em que documentos e informações armazenados em um computador podem se tornar alvos de um ataque de ransomware.
+Essa etapa representa o cenário em que os documentos e dados armazenados em um computador podem se tornar alvos de um ataque de ransomware.
 
 ### 2. Processo de Criptografia
 
@@ -52,11 +50,11 @@ Essa etapa demonstra como um ransomware pode comprometer a disponibilidade dos d
 
 Durante o experimento, foi gerado um arquivo denominado chave.key, responsável por armazenar a chave utilizada no processo de recuperação dos arquivos. A chave permite realizar a operação inversa à criptografia, restaurando o conteúdo original dos documentos.
 
-Esse procedimento demonstra o método de extorção do atacante que poderá negociar a chave de descriptgrafia.
+Esse procedimento demonstra o método de extorção do atacante, que poderá negociar a chave de descriptografia.
 
 ### 4. Mensagem de Resgate Simulada
 
-<img width="808" height="196" alt="mensagem-resgate" src="https://github.com/user-attachments/assets/b2bff67d-6047-4f59-9e51-7d539191f039" />
+<img width="798" height="120" alt="mensagem-resgate" src="https://github.com/user-attachments/assets/c050ad39-e5fd-4a8c-a22a-e8a547cb4a8b" />
 
 Após a criptografia, foi apresentada uma mensagem denominada LEIA ISSO.txt, simulando a comunicação normalmente utilizada por operadores de ransomware. A mensagem informa que os arquivos foram criptografados e apresenta uma solicitação fictícia de pagamento em Bitcoin, seguida do envio de um comprovante para disponibilização da chave de recuperação. 
 
@@ -66,18 +64,17 @@ A mensagem reproduz características de ataques reais, nos quais os criminosos u
 
 Na etapa final, foi utilizado o procedimento de descriptografia com a chave armazenada em chave.key.
 
-Após a execução do processo, os arquivos voltaram a apresentar seus conteúdos originais, permitindo verificar que a recuperação das informações foi realizada corretamente. 
+Após a execução do processo, os arquivos voltaram a apresentar seus conteúdos originais, permitindo verificar que a recuperação dos dados foi realizada corretamente. 
 
-A comparação entre os arquivos antes e depois da criptografia permitiu observar o impacto da operação e validar o funcionamento da rotina de recuperação.
+A comparação entre os arquivos antes e depois da criptografia permitiu observar o impacto da operação e validar o funcionamento do processo de recuperação.
 
 ## Análise de Segurança
 
 O experimento demonstra alguns dos principais riscos associados aos ataques de ransomware: 
 
-- Indisponibilidade de dados: a criptografia impede o acesso aos arquivos originais.
-- Impacto operacional: a perda de acesso a documentos pode interromper atividades pessoais e profissionais.
-- Extorsão financeira: mensagens de resgate exploram a necessidade de recuperação das informações.
-- Gerenciamento de chaves: a segurança e a disponibilidade da chave são fundamentais para a recuperação dos dados.
+- **Indisponibilidade de dados**: a criptografia impede o acesso aos arquivos originais.
+- **Impacto operacional**: a perda de acesso a documentos pode interromper atividades pessoais e profissionais.
+- **Extorsão financeira**: mensagens de resgate exploram a necessidade de recuperação das informações.
 
 Com base no experimento, destacam-se as seguintes medidas de proteção:
 
@@ -85,7 +82,6 @@ Com base no experimento, destacam-se as seguintes medidas de proteção:
 - Manter sistemas operacionais e aplicações atualizados.
 - Utilizar soluções de proteção contra malware e monitoramento de atividades suspeitas.
 - Restringir permissões de acesso aos diretórios e arquivos.
-- Implementar autenticação multifator.
 - Orientar usuários sobre phishing e engenharia social.
 
 ## Conclusão
