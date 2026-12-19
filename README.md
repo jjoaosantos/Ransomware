@@ -88,3 +88,13 @@ Com base no experimento, destacam-se as seguintes medidas de proteção:
 
 A simulação permitiu compreender na prática como um ransomware pode utilizar mecanismos de criptografia para impedir o acesso a arquivos e como mensagens de resgate são empregadas para pressionar as vítimas. O experimento também evidenciou a importância de estratégias preventivas, especialmente a realização de backups e o controle de acesso. Além do aprendizado em Python, a atividade contribuiu para o desenvolvimento de conhecimentos relacionados à análise de ameaças, segurança da informação e documentação de experimentos técnicos.
 
+## Estrutura do Repositório
+
+Malware/
+├── test_files/
+│   ├── dados_confidenciais.txt
+│   └── senhas.txt
+├── LEIA ISSO.txt    
+├── ransomware.py
+└── descriptografar.py
+
