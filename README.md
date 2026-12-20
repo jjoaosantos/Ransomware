@@ -2,7 +2,7 @@
 
 ## Cenário
 
-Foi utilizado como base para o projeto as aulas e atividades propostas pela DIO. Em um ambiente simulado, foi implementado um script de ransoware com Python para compreender o funcionamento básico de ataques que utilizam criptografia para restringir o acesso a arquivos e analisar seus impactos sobre a disponibilidade e a integridade dos dados.
+Foi utilizado como base para o projeto as aulas e atividades propostas pela DIO. Em um ambiente simulado, foi implementado um script de Ransomware com Python para compreender o funcionamento básico de ataques que utilizam criptografia para restringir o acesso a arquivos e analisar seus impactos sobre a disponibilidade e a integridade dos dados.
 
 ## Atividades Desenvolvidas
 
@@ -90,12 +90,14 @@ A simulação permitiu compreender na prática como um ransomware pode utilizar 
 
 ## Estrutura do Repositório
 ```
-Malware/
+Ransomware/
 ├── test_files/
 │   ├── dados_confidenciais.txt
 │   └── senhas.txt
 ├── LEIA ISSO.txt    
 ├── ransomware.py
-└── descriptografar.py
+├── descriptografar.py
+└── README.md
+
 ```
 
